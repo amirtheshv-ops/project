@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amirthesh V | Portfolio</title>
+
+  
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+
+<header>
+
+    <div class="logo">
+        <h2>MY PORTFOLIO</h2>
+    </div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <button id="themeBtn" onclick="toggleTheme()">
+        Dark Mode
+    </button>
+
+</header>
+
+
+<section id="home" class="hero">
+
+    <div class="hero-image">
+
+        <img src="passport size photo.png"
+            alt="Profile Photo">
+
+    </div>
+
+    <div class="hero-content">
+
+        <h1>Hello, I'm <span>Amirthesh</span></h1>
+
+        <h3>B.Tech Information Technology Student</h3>
+
+        <p>
+
+            Passionate about Python, Java, Web Development,
+            Database Management and Software Development.
+            I enjoy building projects and learning new
+            technologies.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+            <a href="resume.pdf" class="btn secondary" download>
+                Download Resume
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am currently pursuing my B.Tech in Information Technology
+at SRM Institute of Science and Technology.
+
+I enjoy solving programming problems, learning new technologies,
+and developing web applications.
+
+Apart from coding, I love playing cricket and continuously
+improving my technical skills.
+
+</p>
+
+</section>
+
+
+
+<section id="education">
+
+<h2>Education</h2>
+
+<table>
+
+<tr>
+
+<th>Qualification</th>
+
+<th>Institution</th>
+
+<th>Year</th>
+
+</tr>
+
+<tr>
+
+<td>B.Tech Information Technology</td>
+
+<td>SRM Institute of Science and Technology</td>
+
+<td>2024 - 2028</td>
+
+</tr>
+
+</table>
+
+</section>
+
+
+
+<div class="skills-container">
+
+<div class="skill-card">
+<i class="fab fa-python"></i>
+<h3>Python</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-java"></i>
+<h3>Java</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-html5"></i>
+<h3>HTML5</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-css3-alt"></i>
+<h3>CSS3</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill-card">
+<i class="fas fa-database"></i>
+<h3>MySQL</h3>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-card">
+
+<h3>Food Delivery Management System</h3>
+
+<p>
+
+Developed using Python, Tkinter and MySQL.
+
+Features include customer login, order management,
+delivery tracking and database connectivity.
+
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Personal Portfolio Website</h3>
+
+<p>
+
+Designed and developed a responsive personal portfolio
+using HTML, CSS and JavaScript with Dark Mode support.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="achievements">
+
+<h2>Achievements</h2>
+
+<ul>
+
+<li>Completed Python Programming Course</li>
+
+<li>Participated in Coding Competitions</li>
+
+<li>Built Multiple Academic Projects</li>
+
+<li>Learning Full Stack Web Development</li>
+
+</ul>
+
+</section>
+
+
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm" onsubmit="return validateForm()">
+
+    <input type="text" id="name" placeholder="Your Name">
+    <small id="nameError" class="error"></small>
+
+    <input type="email" id="email" placeholder="Your Email">
+    <small id="emailError" class="error"></small>
+
+    <textarea id="message" placeholder="Write your message"></textarea>
+    <small id="messageError" class="error"></small>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+<div class="contact-info">
+
+<p>
+
+<i class="fas fa-envelope"></i>
+
+<strong>Email:</strong>
+
+amirtheshv@gmail.com
+
+</p>
+
+<p>
+
+<i class="fas fa-phone"></i>
+
+<strong>Phone:</strong>
+
++91 9445395310
+
+</p>
+
+<p>
+
+<i class="fab fa-github"></i>
+
+<a href="https://github.com/amirtheshv-ops" target="_blank">
+
+github.com/amirtheshv-ops
+
+</a>
+
+</p>
+
+<p>
+
+<i class="fab fa-linkedin"></i>
+
+<a href="https://linkedin.com/in/yourusername" target="_blank">
+
+LinkedIn Profile
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>
+
+© 2026 Amirthesh V | All Rights Reserved
+
+</p>
+
+</footer>
+
+</body>
+</html>
